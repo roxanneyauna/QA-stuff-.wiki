@@ -1,7 +1,7 @@
 In regression testing for an online insurance platform ecommerce, the focus is on ensuring that new code changes or updates do not adversely impact existing functionalities.
 
 Attached sample test planning and design 
-[regressionCopy.xlsx](https://github.com/roxanneyauna/QA-stuff-/files/13998134/regressionCopy.xlsx)
+
 
 
 
