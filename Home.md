@@ -29,3 +29,4 @@ Key Features:
 Customers: Users looking to purchase insurance.
 Administrators: Responsible for managing products, user accounts, and overseeing the application process.
 
+Please check side bars for more information
