@@ -3,6 +3,9 @@ In regression testing for an online insurance platform ecommerce, the focus is o
 Attached sample test planning and design 
 
 
+[regressionCopy.xlsx](https://github.com/roxanneyauna/QA-stuff-/files/13998137/regressionCopy.xlsx)
+
+
 
 
 
